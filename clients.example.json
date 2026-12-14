@@ -1,0 +1,13 @@
+{
+  "clients": [
+    {
+      "name": "Tool Manager (dev)",
+      "clientId": "tool-manager-dev",
+      "clientSecret": "<at least 32 random characters, the same as OAUTH_CLIENT_SECRET>",
+      "redirectUris": [
+        "http://localhost:18279/tool-manager/api/auth/callback/ws-system",
+        "http://127.0.0.1:18279/tool-manager/api/auth/callback/ws-system"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "users": [
+    {
+      "loginName": "Lamlib",
+      "name": "Nathan",
+      "department": "PCC",
+      "email": null,
+      "password": "dev123"
+    },
+    {
+      "loginName": "an.nguyen",
+      "name": "An Nguyen",
+      "department": "Test Engineering",
+      "email": null,
+      "password": "dev123"
+    },
+    {
+      "loginName": "binh.tran",
+      "name": "Binh Tran",
+      "department": "Manufacturing Engineering",
+      "email": null,
+      "password": "dev123"
+    },
+    {
+      "loginName": "chi.le",
+      "name": "Chi Le",
+      "department": "Quality",
+      "email": null,
+      "password": "dev123"
+    },
+    {
+      "loginName": "dung.pham",
+      "name": "Dung Pham",
+      "department": "Production",
+      "email": null,
+      "password": "dev123"
+    },
+    {
+      "loginName": "hoa.vu",
+      "name": "Hoa Vu",
+      "department": "Test Engineering",
+      "email": null,
+      "password": "dev123"
+    },
+    {
+      "loginName": "khanh.do",
+      "name": "Khanh Do",
+      "department": "Manufacturing Engineering",
+      "email": null,
+      "password": "dev123"
+    },
+    {
+      "loginName": "linh.bui",
+      "name": "Linh Bui",
+      "department": "Quality",
+      "email": null,
+      "password": "dev123"
+    },
+    {
+      "loginName": "minh.hoang",
+      "name": "Minh Hoang",
+      "department": "Production",
+      "email": null,
+      "password": "dev123"
+    },
+    {
+      "loginName": "locked.user",
+      "name": "Locked User",
+      "department": "Production",
+      "email": null,
+      "password": "dev123",
+      "locked": true
+    }
+  ]
+}
