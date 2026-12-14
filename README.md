@@ -30,7 +30,7 @@ Code, token và phiên chỉ nằm trong bộ nhớ: khởi động lại SSO th
 
 ## Tài khoản và client
 
-- `users.json`: tài khoản thử (`loginName`, `name`, `department`, `email`, `password`, `locked`). Sửa file là có hiệu lực ngay, không cần khởi động lại. `loginName` không phân biệt hoa thường khi đăng nhập. Có sẵn `Lamlib` (quản trị trong `ADMIN_USERNAMES`), 8 người demo của `seed-demo.mjs` và một tài khoản bị khóa.
+- `users.json`: tài khoản thử (`loginName`, `name`, `department`, `email`, `password`, `locked`). Sửa file là có hiệu lực ngay, không cần khởi động lại. `loginName` không phân biệt hoa thường khi đăng nhập. Có sẵn 11 tài khoản giống danh sách test UAT của `../0001/docs/guide/uat.md`: `nguyen.van.nhat` (quản trị, đặt trong `ADMIN_USERNAMES`), 9 người có vai trò của `seed-demo.mjs` (phòng công cụ, kỹ sư, hiện trường, hai người ký, mua hàng, chỉ xem, khách hàng, không vai trò) và `nguyen.thanh.binh` bị khóa.
 - `clients.json`: các ứng dụng được phép (`clientId`, `clientSecret`, `redirectUris`). File này chứa secret nên không đưa vào git (`.gitignore`). Trên máy mới: chép `clients.example.json` thành `clients.json` rồi điền `clientSecret` (ví dụ `node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"`), và đặt cùng giá trị đó vào `OAUTH_CLIENT_SECRET` trong `../0001/.env.development`.
 
 ## Nối với tool-manager
